@@ -4,7 +4,9 @@ Windows filesystem
 SAS Enterprise Guide  
 
 # Purpose
-Compile a list of all available SAS code (embedded, point&click generated and sas code files)  
+Compile a list of all available SAS code (embedded, point&click generated and sas code files) within  
+a file system folder and all its contents  
+
 > extension:  
 >   
 > Once known which code is available, that code can be searched for calls to other code. With this information it becomes more simple, before modifying code, to found out which other code might be affected by this modifications  
